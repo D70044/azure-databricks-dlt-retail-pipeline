@@ -1,0 +1,8 @@
+cdc_seq,operation,customer_id,customer_name,email,city,segment
+1,INSERT,C001,Aisha Khan,aisha@example.com,Austin,consumer
+2,INSERT,C002,Mateo Ruiz,mateo@example.com,Denver,consumer
+3,INSERT,C003,Priya Nair,priya@example.com,Chicago,business
+4,UPDATE,C001,Aisha Khan,aisha.khan@example.com,Dallas,consumer
+5,INSERT,C004,Jordan Lee,jordan@example.com,Seattle,business
+6,DELETE,C002,,,,
+7,UPDATE,C003,Priya Nair,priya@example.com,Seattle,business
