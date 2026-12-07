@@ -3,6 +3,7 @@
 End-to-end data engineering project built live in a Databricks workspace: an online-retail orders pipeline using **Unity Catalog**, **Delta Live Tables (Lakeflow Declarative Pipelines)**, and **Delta Lake** tables in a medallion (bronze → silver → gold) layout.
 
 > Personal portfolio project built from public Databricks documentation with simulated data. Not employer work.
+![Completed Delta Live Tables pipeline graph](Screenshot%202026-12-07%20170650.png)
 
 ## What it does
 
